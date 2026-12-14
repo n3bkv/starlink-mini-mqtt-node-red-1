@@ -193,7 +193,7 @@ If you find this useful, star ⭐ the repo! It helps others discover it.
 
 ---
 
-##More Info
+## More Info
 
 Blog: https://hamradiohacks.blogspot.com
 
